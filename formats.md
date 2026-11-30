@@ -10,16 +10,16 @@ How formats are tested:
 - About 1 in 3 new videos is an experiment (a new format or a re-test). The rest come from KEPT formats.
 - Fixed for every video (not tested): strong first frame, voice from 0.0 s, question on screen from frame 1, loop ending, ≥60 s.
 
-## Current status (updated 2026-11-26)
+## Current status (updated 2026-11-30)
 
 | Format | Status | Tries (new hook rules) | TikTok % watched | Instagram % watched | Notes |
 |---|---|---|---|---|---|
-| Escalation ladder (louder, hotter, deeper, …) | KEPT (best) | 4 | 18–32% | 28–38% | Most views on IG (~1,300) and YT (~1,100) |
-| A/B survival (Part 1, vote) | KEPT (watch) | 1 | 10–17% | 23–70% | Station leak held 70% on IG |
+| Escalation ladder (louder, hotter, deeper, …) | KEPT (best) | 6 (results for tries 4–6 pending) | 18–32% | 28–38% | Most views on IG (~1,300) and YT (~1,100) |
+| A/B survival (Part 1, vote) | KEPT (watch) | 2 (cave, Nov 30, pending) | 10–17% | 23–70% | Station leak held 70% on IG |
 | Build a ___ from scratch | PROBATION | 0 | 17–28% | 11–22% | Low views |
 | Invent the ___ | PROBATION | 0 | 13% | 36% | Low views. Last chance with the measured rules below ("invent v2"), Nov 27 toilet |
 | Minute by minute (timer) | AT RISK | 2 | 9–18% | 15–21% | Both tries at or below average; try 3 decides |
-| World-scale "What if" story | RE-TEST | 2 | 17% | 26–102% | Old format; "Sun went out" is top YT Short (1,346). Re-test: asteroid (Nov 24) |
+| World-scale "What if" story | RE-TEST | 3 (solar storm, Nov 30, pending; decides) | 17% | 26–102% | Old format; "Sun went out" is top YT Short (1,346). Re-test: asteroid (Nov 24) |
 | Ranking countdown (5 → 1) | TESTING | 1 | 19% | 23% | New, first: coldest places (Nov 26) |
 | Weird choice that was right | TESTING | 0 | – | – | New: mocked choice, proven right in the last seconds. First: Imperial Hotel 1923 (Nov 27) |
 
@@ -52,6 +52,9 @@ How formats are tested:
 | 2026-11-28 | breath_ladder | Ladder (try 5) | | | | |
 | 2026-11-28 | car_minutes | Minute-by-minute (try 3, decides) | | | | |
 | 2026-11-28 | animals_ranking | Ranking (try 2) | | | | |
+| 2026-11-30 | quake_ladder | Ladder (try 6) | | | | TT/IG Mon 12:00, YT Thu 3 Dec 01:30 |
+| 2026-11-30 | cave_ab | A/B (try 2) | | | | TT/IG Mon 16:00, YT Thu 3 Dec 14:00 |
+| 2026-11-30 | solar_story | Story re-test (try 3, decides) | | | | TT/IG Mon 20:00, YT Fri 4 Dec 02:30 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
