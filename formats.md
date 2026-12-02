@@ -55,6 +55,7 @@ How formats are tested:
 | 2026-11-30 | quake_ladder | Ladder (try 6) | | | | TT/IG Mon 12:00, YT Thu 3 Dec 01:30 |
 | 2026-11-30 | cave_ab | A/B (try 2) | | | | TT/IG Mon 16:00, YT Thu 3 Dec 14:00 |
 | 2026-11-30 | solar_story | Story re-test (try 3, decides) | | | | TT/IG Mon 20:00, YT Fri 4 Dec 02:30 |
+| 2026-12-02 | subway_rules | Survival Rules (NEW, try 1, noir look pilot) | | | | TT/IG Wed 12:00, YT Fri 4 Dec 15:00 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 

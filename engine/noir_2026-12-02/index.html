@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BB;src:url(bebas.woff)}
+@font-face{font-family:AN;src:url(anton.woff)}
+@font-face{font-family:IB;src:url(inter.woff);font-weight:700}
+html,body{margin:0;background:#05070d}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0a0f1c}
+#scene{position:absolute;inset:0}
+#scene svg{position:absolute;inset:0;width:1080px;height:1920px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 75% 60% at 50% 46%,rgba(0,0,0,0) 45%,rgba(2,4,12,.62) 100%);pointer-events:none}
+#fx{position:absolute;inset:0;pointer-events:none}
+#chip{position:absolute;left:0;right:0;top:206px;text-align:center}
+#chip span{display:inline-flex;align-items:center;gap:12px;padding:9px 24px 8px;border-radius:30px;background:rgba(8,10,18,.82);border:2px solid rgba(255,64,88,.75);font-family:IB,sans-serif;font-weight:700;font-size:25px;color:#f1f3f8;letter-spacing:2.5px}
+#chip i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#ff4058;box-shadow:0 0 10px #ff4058}
+#sub{position:absolute;left:0;right:0;top:262px;text-align:center}
+#sub span{display:inline-flex;align-items:center;gap:10px;padding:6px 18px;border-radius:24px;background:rgba(8,10,18,.78);border:2px solid rgba(255,196,60,.7);font-family:IB,sans-serif;font-weight:700;font-size:21px;color:#f1f3f8;letter-spacing:2px}
+#sub i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#ffc43c}
+#cap{position:absolute;left:60px;right:60px;top:1262px;text-align:center;font-family:BB;font-size:104px;line-height:1;color:#f5f5fa;letter-spacing:1.5px;word-spacing:6px;-webkit-text-stroke:3px rgba(0,0,0,.55);paint-order:stroke fill;text-shadow:0 4px 0 rgba(0,0,0,.55),0 0 28px rgba(0,0,0,.75)}
+</style></head><body>
+<div id="stage"><div id="scene"></div><div id="vig"></div><div id="fx"></div>
+<div id="chip"><span><i></i><b id="chipv"></b></span></div><div id="sub"><span><i></i><b id="subv"></b></span></div><div id="cap"></div></div>
+<script type="module" src="noir.js"></script></body></html>
