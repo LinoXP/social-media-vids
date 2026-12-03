@@ -146,6 +146,12 @@ def crowd(lvl=.35, dur=2.5):
     t = T(dur); y = sum(bp(noise(dur), lo, lo * 2.2) * (1 + .7 * np.sin(2 * np.pi * R.uniform(1, 4) * t + R.uniform(0, 6))) for lo in (250, 420, 700, 1100))
     return norm(fade(y, .2, .5)) * lvl
 
+def horn(lvl=.6, dur=.25):  # ship whistle blast
+    t = T(dur + .15); f = 116 * (1 + .003 * np.sin(2 * np.pi * 5 * t))
+    y = saw(f, t) + .7 * saw(f * 1.5, t) + .5 * saw(f * 2, t)
+    env = np.clip(t / .03, 0, 1) * np.clip((dur + .15 - t) / .12, 0, 1)
+    return norm(sat(lp(y, 1400) * env, 1.8)) * lvl
+
 # ---------- beds ----------
 def room_tone(dur, lvl=.12):
     return norm(lp(noise(dur), 260) + .3 * np.sin(2 * np.pi * 60 * T(dur))) * lvl
@@ -155,7 +161,7 @@ def stair_wind(dur, lvl=.15):
 SOUNDS = dict(impact=impact, braam=braam, stinger=stinger, metal_bang=metal_bang, door_slam=door_slam, lock_click=lock_click,
               whoosh=whoosh, swish=swish, riser=riser, rev_hit=rev_hit, heartbeat=heartbeat, growl=growl, breath=breath, steps=steps,
               bang_door=bang_door, fire_alarm=fire_alarm, ding=ding, motor=motor, buzz=buzz, tick=tick, pop=pop, phone_ring=phone_ring,
-              static=static, crowd=crowd)
+              static=static, crowd=crowd, horn=horn)
 BEDS = dict(room=room_tone, stair=stair_wind)
 
 # ---------- reverb ----------
@@ -184,7 +190,7 @@ def score(total, plan, bpm=104, root=55.0):
     notes = np.where(((t // (beat * 8)) % 2) == 1, np.where(((t // e8) % 8) >= 6, root * 1.0595, root), root)
     ph8 = (t % e8) / e8; pe = np.exp(-ph8 * 5)
     pulse = lp(saw(notes, t) + .5 * sq(notes / 2, t), 500) * pe
-    ph16 = (t % e16) / e16; hat = hp(noise(total), 6000) * np.exp(-ph16 * 40)
+    ph16 = (t % e16) / e16; hat = hp(R.standard_normal(n), 6000) * np.exp(-ph16 * 40)
     phb = (t % beat) / beat; kick = np.sin(2 * np.pi * (45 + 90 * np.exp(-phb * beat * 30)) * phb * beat) * np.exp(-phb * beat * 9)
     hi = sum(np.sin(2 * np.pi * f * t) for f in (440 * 2, 466.2 * 2)) * (.5 + .5 * np.sin(2 * np.pi * 6 * t))
     c = lambda a, b: np.clip((I - a) / (b - a), 0, 1)
