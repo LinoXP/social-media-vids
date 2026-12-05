@@ -58,6 +58,7 @@ How formats are tested:
 | 2026-12-02 | subway_rules | Survival Rules (NEW, try 1, noir look pilot) | | | | TT/IG Wed 12:00, YT Fri 4 Dec 15:00 |
 | 2026-12-02 | tower_rules | Survival Rules (try 2, new sound kit v2) | | | | TT/IG Wed 16:00, YT Sat 5 Dec 03:30 |
 | 2026-12-03 | ship_rules | Survival Rules (try 3) | | | | TT/IG Thu 16:00, YT Sat 5 Dec 16:00 |
+| 2026-12-06 | airport_rules | Survival Rules (try 4, new narrator voice: michael/liam mix tuned to reference) | | | | TT/IG Sun 12:00, YT Sun 6 Dec 04:30 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
