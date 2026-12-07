@@ -60,6 +60,7 @@ How formats are tested:
 | 2026-12-03 | ship_rules | Survival Rules (try 3) | | | | TT/IG Thu 16:00, YT Sat 5 Dec 16:00 |
 | 2026-12-06 | airport_rules | Survival Rules (try 4, new narrator voice: michael/liam mix tuned to reference) | | | | TT/IG Sun 12:00, YT Sun 6 Dec 04:30 |
 | 2026-12-07 | hospital_rules | Survival Rules (try 5; tests subway pattern: cold-open dialogue + human dilemma ending) | | | | TT/IG Mon 12:00, YT Mon 12:30 |
+| 2026-12-07 | piggly_kit | Stickman-Kit history story (NEW look test: Remotion 3D stickman kit, true business story, no survival rules) | | | | TT/IG Mon 20:00, YT Tue 8 Dec 01:00 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
