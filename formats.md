@@ -66,6 +66,7 @@ How formats are tested:
 | 2026-12-09 | parking_meter | Kit true story (Carl Magee, first parking meter 1935) | | | | TT/IG Wed 12:00, YT Wed 17:00 |
 | 2026-12-09 | shopping_cart | Kit true story (Sylvan Goldman, first shopping cart 1937, hired models) | | | | TT/IG Wed 20:00, YT Thu 05:30 |
 | 2026-12-10 | quake_rules | Survival Rules in kit look (try 3: earthquake in a grocery store, Drop Cover Hold On) | | | | TT/IG Thu 12:00, YT Thu 18:00 |
+| 2026-12-10 | ponzi | Kit true story (Charles Ponzi, Boston 1920) | | | | TT/IG Thu 20:00, YT Fri 06:30 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
