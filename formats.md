@@ -64,6 +64,7 @@ How formats are tested:
 | 2026-12-08 | market_rules | Survival Rules in stickman-kit look (try 1; same format as hospital, new look -> isolates the look effect) | | | | TT/IG Tue 16:00, YT Tue 16:00 |
 | 2026-12-08 | tram_rules | Survival Rules in stickman-kit look (try 2; no monster, real blizzard, streetcar set) | | | | TT/IG Tue 20:00, YT Wed 9 Dec 04:30 |
 | 2026-12-09 | parking_meter | Kit true story (Carl Magee, first parking meter 1935) | | | | TT/IG Wed 12:00, YT Wed 17:00 |
+| 2026-12-09 | shopping_cart | Kit true story (Sylvan Goldman, first shopping cart 1937, hired models) | | | | TT/IG Wed 20:00, YT Thu 05:30 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
