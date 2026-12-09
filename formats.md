@@ -68,6 +68,7 @@ How formats are tested:
 | 2026-12-10 | quake_rules | Survival Rules in kit look (try 3: earthquake in a grocery store, Drop Cover Hold On) | | | | TT/IG Thu 12:00, YT Thu 18:00 |
 | 2026-12-10 | ponzi | Kit true story (Charles Ponzi, Boston 1920) | | | | TT/IG Thu 20:00, YT Fri 06:30 |
 | 2026-12-11 | tornado_rules | Survival Rules in kit look (try 4: tornado downtown, real CDC/NWS rules) | | | | TT/IG Fri 12:00, YT Fri 19:00 |
+| 2026-12-11 | sliced_bread | Kit true story (Otto Rohwedder, sliced bread 1928, 1943 ban) | | | | TT/IG Fri 20:00, YT Sat 07:30 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
