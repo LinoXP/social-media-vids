@@ -63,9 +63,13 @@ How formats are tested:
 | 2026-12-07 | piggly_kit | Stickman-Kit history story (NEW look test: Remotion 3D stickman kit, true business story, no survival rules) | | | | TT/IG Mon 20:00, YT Tue 8 Dec 03:30 (YT channel was reconnected in Buffer, the 01:00 post was lost) |
 | 2026-12-08 | market_rules | Survival Rules in stickman-kit look (try 1; same format as hospital, new look -> isolates the look effect) | | | | TT/IG Tue 16:00, YT Tue 16:00 |
 | 2026-12-08 | tram_rules | Survival Rules in stickman-kit look (try 2; no monster, real blizzard, streetcar set) | | | | TT/IG Tue 20:00, YT Wed 9 Dec 04:30 |
+| 2026-12-09 | parking_meter | Kit true story (Carl Magee, first parking meter 1935) | | | | TT/IG Wed 12:00, YT Wed 17:00 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
 Baseline (Nov 20–23, full-length videos, old hooks): TikTok ~15% watched, Instagram ~29%. First-day numbers; re-check after 3 days.
 
 Note 2026-12-07 (TikTok, Buffer metrics as of Dec 6): subway_rules avg watch 18.6 s (best), quake_ladder 10.3 s / 34 likes, tower 9.2 s, ship 8.9 s, airport 7.0 s (1 day), solar 5.5 s, cave 5.3 s. Views flat ~650-740 for all.
+
+
+Note 2026-12-09: never run two Remotion renders at the same time in the sandbox. Concurrent renders produced white/black frames (checked with chk.sh brightness test).
