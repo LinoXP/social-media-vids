@@ -19,9 +19,10 @@ def ltas(x, n=1024, h=256):
     idx = np.arange(0, len(x) - n, h); fr = np.stack([x[i:i+n] * np.hanning(n) for i in idx])
     P = np.abs(np.fft.rfft(fr, axis=1)) ** 2; e = P.sum(1); return 10 * np.log10(P[e > np.percentile(e, 55)].mean(0) + 1e-12)
 raw = []
+from numspeak import speak as speak_numbers  # years as people say them: 1935 -> nineteen thirty-five
 for line in L:
     who, text = line[0], line[1]; cfg = VOICE[who]
-    say = spoken(parse(text)); a, sr = k.create(say, voice=style(cfg[0]), speed=cfg[1], lang="en-us")
+    say = speak_numbers(spoken(parse(text))); a, sr = k.create(say, voice=style(cfg[0]), speed=cfg[1], lang="en-us")
     raw.append((who, say, a.astype(np.float64), len(cfg) > 2 and cfg[2] == 'ref'))
 # one EQ curve for the whole narrator, measured on all of its raw lines
 refl = [resample_poly(a, WSR, sr) for w, s, a, r in raw if r]

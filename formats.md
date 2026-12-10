@@ -78,3 +78,5 @@ Note 2026-12-07 (TikTok, Buffer metrics as of Dec 6): subway_rules avg watch 18.
 
 
 Note 2026-12-09: never run two Remotion renders at the same time in the sandbox. Concurrent renders produced white/black frames (checked with chk.sh brightness test).
+
+Note 2026-12-11: TTS now speaks years the normal way (1935 = nineteen thirty-five, not nineteen hundred thirty-five) and money as "sixty-one dollars" (Kokoro said "dollar sixty-one"). See numspeak.py, called from tts.py.
