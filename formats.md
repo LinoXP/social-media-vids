@@ -86,3 +86,5 @@ Note 2026-12-07 (TikTok, Buffer metrics as of Dec 6): subway_rules avg watch 18.
 Note 2026-12-09: never run two Remotion renders at the same time in the sandbox. Concurrent renders produced white/black frames (checked with chk.sh brightness test).
 
 Note 2026-12-11: TTS now speaks years the normal way (1935 = nineteen thirty-five, not nineteen hundred thirty-five) and money as "sixty-one dollars" (Kokoro said "dollar sixty-one"). See numspeak.py, called from tts.py.
+
+Note 2026-12-14: first LONG-FORM pilot for YouTube (16:9, 6:52): `videos/2026-12-14_ocean_depth_longform.mp4`, "Journey to the bottom of the ocean" (depth-journey format, chapters per ocean zone, HUD with depth/pressure/temp/light). Not for TikTok/IG. Judge on YouTube average view duration and 30-s retention. Source: engine/longform_ocean_2026-12-14/.
