@@ -73,6 +73,7 @@ How formats are tested:
 | 2026-12-14 | first_traffic_light | Kit true story (Cleveland 1914 signal, Potts yellow 1920, Garrett Morgan 1923; new signals kit) | | | | TT/IG Mon 20:00, YT Tue 00:30 |
 | 2026-12-15 | paper_bag | Kit true story (Margaret Knight, paper bag machine, Annan court case 1871; new bags kit) | | | | TT/IG Tue 12:00, YT Tue 13:00 |
 | 2026-12-15 | lightning_rules | Survival Rules in kit look (lightning downtown, NOAA/NWS rules; new storm kit, rain bed, thunder sfx) | | | | TT/IG Tue 20:00, YT Wed 01:30 |
+| 2026-12-16 | frozen_food | Kit true story (Clarence Birdseye, Labrador, frozen food 1930; new arctic kit) | | | | TT/IG Wed 12:00, YT Wed 14:00 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
