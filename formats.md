@@ -75,6 +75,7 @@ How formats are tested:
 | 2026-12-15 | lightning_rules | Survival Rules in kit look (lightning downtown, NOAA/NWS rules; new storm kit, rain bed, thunder sfx) | | | | TT/IG Tue 20:00, YT Wed 01:30 |
 | 2026-12-16 | frozen_food | Kit true story (Clarence Birdseye, Labrador, frozen food 1930; new arctic kit) | | | | TT/IG Wed 12:00, YT Wed 14:00 |
 | 2026-12-16 | molasses_flood | Kit true story (Great Molasses Flood, Boston 1919; new flood kit: tank, wave, El) | | | | TT/IG Wed 20:00, YT Thu 02:30 |
+| 2026-12-17 | car_sinking_rules | Survival Rules in noir look (car in a lake, SWOC rules from Giesbrecht; rebuilt from repo after sandbox reset, kit base project was not in the repo) | | | | TT/IG Thu 12:00, YT Thu 15:00 |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
@@ -88,3 +89,6 @@ Note 2026-12-09: never run two Remotion renders at the same time in the sandbox.
 Note 2026-12-11: TTS now speaks years the normal way (1935 = nineteen thirty-five, not nineteen hundred thirty-five) and money as "sixty-one dollars" (Kokoro said "dollar sixty-one"). See numspeak.py, called from tts.py.
 
 Note 2026-12-14: first LONG-FORM pilot for YouTube (16:9, 6:52): `videos/2026-12-14_ocean_depth_longform.mp4`, "Journey to the bottom of the ocean" (depth-journey format, chapters per ocean zone, HUD with depth/pressure/temp/light). Not for TikTok/IG. Uploaded manually in YouTube Studio (Buffer only does Shorts): https://youtu.be/d7TdprL7_i8, scheduled public Sat 19 Dec 2026 19:00 Berlin. Judge on YouTube average view duration and 30-s retention. Source: engine/longform_ocean_2026-12-14/.
+
+
+Note 2026-12-17: the Stickman Kit base project (kit_test, from the styxscales zip) is NOT in this repo, only per-video files and kits. After a sandbox reset it can't be rebuilt without the zip. The noir engine is fully rebuildable from engine/noir_2026-12-02 (+ shared_2026-11-30/common.py, render.js, engine/voice).
