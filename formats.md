@@ -76,6 +76,8 @@ How formats are tested:
 | 2026-12-16 | frozen_food | Kit true story (Clarence Birdseye, Labrador, frozen food 1930; new arctic kit) | | | | TT/IG Wed 12:00, YT Wed 14:00 |
 | 2026-12-16 | molasses_flood | Kit true story (Great Molasses Flood, Boston 1919; new flood kit: tank, wave, El) | | | | TT/IG Wed 20:00, YT Thu 02:30 |
 | 2026-12-17 | car_sinking_rules | Survival Rules in noir look (car in a lake, SWOC rules from Giesbrecht; rebuilt from repo after sandbox reset, kit base project was not in the repo) | | | | TT/IG Thu 12:00, YT Fri 15:00 (Buffer now allows only 1 YT post per day; frozen_food YT retry moved to Sat 15:00) |
+| 2026-12-18 | house_fire_rules | Survival Rules in noir look (house fire at 3 AM: get low, back of hand, hot door stays shut, seal the door; UL FSRI closed-door test) | | | | TT/IG Fri 16:00, YT Sun 15:00 |
+| note | car_sinking_rules metrics after ~1 day | TikTok 247 views, avg 10.8 s; Instagram 174 views, avg 21.9 s | | | | |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
 
