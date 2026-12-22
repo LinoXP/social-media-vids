@@ -78,9 +78,9 @@ How formats are tested:
 | 2026-12-17 | car_sinking_rules | Survival Rules in noir look (car in a lake, SWOC rules from Giesbrecht; rebuilt from repo after sandbox reset, kit base project was not in the repo) | | | | TT/IG Thu 12:00, YT Fri 15:00 (Buffer now allows only 1 YT post per day; frozen_food YT retry moved to Sat 15:00) |
 | 2026-12-18 | house_fire_rules | Survival Rules in noir look (house fire at 3 AM: get low, back of hand, hot door stays shut, seal the door; UL FSRI closed-door test) | | | | TT/IG Fri 16:00, YT Sun 15:00 |
 | 2026-12-18 | rip_current_rules | Survival Rules, first DAYLIGHT setting in noir engine (beach, rip current: don't fight, flip and float, swim parallel, wave; NOAA/NWS/USLA) | | | | TT/IG Fri 20:00, YT Mon 21 Dec 15:00 |
-| 2026-12-24 | amazon_fall_story | True story in noir look (NEW mix, try 1: Juliane Koepcke, LANSA 508, Christmas Eve 1971; hook question on frame 1, loops) | | | | Rendered 22 Dec, not scheduled yet |
-| 2026-12-25 | christmas_truce_story | True story in noir look (try 2: Christmas Truce 1914, "you" narration, dilemma ending) | | | | Rendered 22 Dec, not scheduled yet |
-| 2026-12-26 | sunken_ship_story | True story in noir look (try 3, decides: Harrison Okene, 60 h in an air pocket, 2013) | | | | Rendered 22 Dec, not scheduled yet |
+| 2026-12-24 | amazon_fall_story | True story in noir look (NEW mix, try 1: Juliane Koepcke, LANSA 508, Christmas Eve 1971; hook question on frame 1, loops) | | | | TT/IG/YT Thu 24 Dec 16:00 |
+| 2026-12-25 | christmas_truce_story | True story in noir look (try 2: Christmas Truce 1914, "you" narration, dilemma ending) | | | | TT/IG/YT Fri 25 Dec 16:00 |
+| 2026-12-26 | sunken_ship_story | True story in noir look (try 3, decides: Harrison Okene, 60 h in an air pocket, 2013) | | | | TT/IG/YT Sat 26 Dec 16:00 |
 | note | car_sinking_rules metrics after ~1 day | TikTok 247 views, avg 10.8 s; Instagram 174 views, avg 21.9 s | | | | |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).
@@ -100,3 +100,5 @@ Note 2026-12-14: first LONG-FORM pilot for YouTube (16:9, 6:52): `videos/2026-12
 Note 2026-12-17: the Stickman Kit base project (kit_test, from the styxscales zip) is NOT in this repo, only per-video files and kits. After a sandbox reset it can't be rebuilt without the zip. The noir engine is fully rebuildable from engine/noir_2026-12-02 (+ shared_2026-11-30/common.py, render.js, engine/voice).
 
 Note 2026-12-22: `engine/noir_2026-12-02/amazon` fixes the arm direction in char() (raised arms used to cross the body) and adds jungle, storm, seat row, plane, creek and hut scenes plus thunder, rain and jungle sounds. Copy noir.js from there for new videos. TikTok avg watch time so far: true stories ~13 s, survival rules ~9 s.
+
+Note 2026-12-22: house_fire_rules failed on YouTube on 20 Dec (daily limit), rescheduled to Wed 23 Dec 15:00.
