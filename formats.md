@@ -79,6 +79,8 @@ How formats are tested:
 | 2026-12-18 | house_fire_rules | Survival Rules in noir look (house fire at 3 AM: get low, back of hand, hot door stays shut, seal the door; UL FSRI closed-door test) | | | | TT/IG Fri 16:00, YT Sun 15:00 |
 | 2026-12-18 | rip_current_rules | Survival Rules, first DAYLIGHT setting in noir engine (beach, rip current: don't fight, flip and float, swim parallel, wave; NOAA/NWS/USLA) | | | | TT/IG Fri 20:00, YT Mon 21 Dec 15:00 |
 | 2026-12-24 | amazon_fall_story | True story in noir look (NEW mix, try 1: Juliane Koepcke, LANSA 508, Christmas Eve 1971; hook question on frame 1, loops) | | | | Rendered 22 Dec, not scheduled yet |
+| 2026-12-25 | christmas_truce_story | True story in noir look (try 2: Christmas Truce 1914, "you" narration, dilemma ending) | | | | Rendered 22 Dec, not scheduled yet |
+| 2026-12-26 | sunken_ship_story | True story in noir look (try 3, decides: Harrison Okene, 60 h in an air pocket, 2013) | | | | Rendered 22 Dec, not scheduled yet |
 | note | car_sinking_rules metrics after ~1 day | TikTok 247 views, avg 10.8 s; Instagram 174 views, avg 21.9 s | | | | |
 
 YouTube schedule (from Nov 27): one post every 12.5 h (rolling 24 h limit = max 2; fixed 08/20 made every 3rd post fail).

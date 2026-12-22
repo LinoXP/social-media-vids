@@ -1,0 +1,31 @@
+import json
+TL = json.load(open('timeline.json')); sh = TL['shots']; cut = lambda i, j: sh[i]['cuts'][j]
+C = [["score", [[0,0,4],[1,0,1],[2,0,2],[3,0,4],[5,0,2],[6,0,1],[8,0,2],[10,0,3],[12,0,2],[14,0,4],[16,0,3],[17,0,2],[19,0,.5],[20,0,2],[21,0,3]], 90], ["bed",0,0,"deep",.24], ["bed",1,3,"rain",.24], ["bed",4,18,"deep",.24], ["bed",20,20,"deep",.2], ["bed",21,21,"lake",.2], ["autocuts",.28]]
+def at(i,t,name,**kw): C.append([i,t,name,kw])
+at(0,0,'impact',lvl=.6); at(0,0,'gurgle',lvl=.45,dur=2.4); at(0,.4,'breath',lvl=.45,n=3,rate=1.1)
+at(0,cut(0,2),'stinger',lvl=.8); at(0,cut(0,2),'impact',lvl=.8)
+at(1,0,'rev_hit',lvl=.4); at(1,.5,'horn',lvl=.3,dur=.7); at(1,cut(1,1)+.3,'crackle',lvl=.2,dur=1.4)
+at(2,cut(2,1)-.3,'riser',lvl=.6,dur=1.1); at(2,cut(2,1)+.9,'splash',lvl=.9)
+at(3,0,'creak',lvl=.7); at(3,.3,'splash',lvl=.8); at(3,cut(3,1),'metal_bang',lvl=.8); at(3,cut(3,1)+.8,'buzz',lvl=.4,dur=.5)
+at(4,0,'whoosh',lvl=.8,dur=2.6); at(4,0,'gurgle',lvl=.7,dur=3.0,n=26)
+at(5,0,'creak',lvl=.5); at(5,0,'gurgle',lvl=.4); at(5,cut(5,1)-.1,'impact',lvl=.9,sub=38)
+at(6,0,'splash',lvl=.4); at(6,.8,'breath',lvl=.6,n=3,rate=1.6); at(6,cut(6,1)+.2,'pop',lvl=.4)
+at(7,.8,'gurgle',lvl=.4,dur=1.2); at(7,cut(7,1),'ding',lvl=.3)
+at(8,0,'breath',lvl=.45,n=2,rate=1.2)
+for t in (.02,.5,.7): at(8,cut(8,1)+t,'pop',lvl=.35)
+at(9,.5,'buzz',lvl=.35,dur=.6); at(9,1.05,'lock_click',lvl=.5); at(9,cut(9,1),'heartbeat',lvl=.7,bpm=80,beats=3)
+for k in range(8): at(10,k*.24,'tick',lvl=.45)
+at(10,cut(10,1),'breath',lvl=.6,n=3,rate=1.4)
+for j in range(3): at(11,cut(11,j),'impact',lvl=.5,sub=60)
+for t in (.75,cut(12,1),cut(12,1)+.5,cut(12,1)+1.0): at(12,t,'metal_bang',lvl=.75,hall=True)
+at(13,0,'rev_hit',lvl=.45); at(13,.3,'gurgle',lvl=.4); at(13,cut(13,1),'whoosh',lvl=.4,up=False)
+at(14,0,'splash',lvl=.8); at(14,cut(14,1),'heartbeat',lvl=.8,bpm=125,beats=3)
+at(15,0,'breath',lvl=.45,n=2,rate=1.2); at(15,cut(15,1),'stinger',lvl=.85); at(15,cut(15,1),'impact',lvl=.8)
+at(16,0,'gurgle',lvl=.6,dur=1.4,n=20); at(17,.5,'buzz',lvl=.4,dur=.4)
+at(18,0,'door_slam',lvl=.5); at(18,.3,'whoosh',lvl=.4,dur=1.4); at(19,0,'impact',lvl=.4,sub=40)
+at(20,.15,'ding',lvl=.45); at(20,cut(20,1),'splash',lvl=.5); at(20,cut(20,1)+.2,'gurgle',lvl=.35)
+at(21,cut(21,1)-.3,'riser',lvl=.45,dur=1.2)
+for i, s in enumerate(sh):
+    for j, S in enumerate(s['setups']):
+        if S['k'] == 'big': at(i, s['cuts'][j], 'impact', lvl=.7, sub=55)
+json.dump(C, open('cues.json', 'w')); print(len(C), 'cues')
